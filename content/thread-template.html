@@ -1,0 +1,328 @@
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div id="storeAnnouncement" class="store-announcement" data-storefront-announcement hidden aria-live="polite"></div>
+
+  <header class="site-header" id="header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="ORVYNE home">
+        <img class="brand-logo" data-storefront-logo src="/img/ORVYNE%20logo.png.jpeg" alt="ORVYNE" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#features">Design</a>
+        <a href="#specs">Specifications</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" id="cartLink" href="/cart" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount" aria-hidden="true" hidden></span>
+        </a>
+        <a class="btn-t nav-buy" href="#buy">Product details</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-head">
+      <a class="brand" href="#top" aria-label="ORVYNE home"><img class="brand-logo" data-storefront-logo src="/img/ORVYNE%20logo.png.jpeg" alt="ORVYNE" /></a>
+      <button class="icon-btn" id="drawerClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="#story">Story</a>
+      <a href="#features">Design</a>
+      <a href="#specs">Specifications</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="drawer-foot">
+      <a href="#buy" class="btn-t btn-block btn-lg">Product details</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <span id="top"></span>
+
+        <section class="hero" aria-labelledby="hero-title" id="buy">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-storefront-name>ORVYNE</span>
+          <h1 id="hero-title" data-product-fallback>Jewellery.<br><em>ORVYNE.</em></h1>
+          <h1 id="product-title" class="hero-product-title" data-product-slot="title" hidden></h1>
+          <p class="hero-sub" data-product-slot="description" hidden></p>
+
+          <div class="buy-panel">
+            <div class="buy-line" data-product-slot="price" hidden>
+              <span class="price" data-product-value></span>
+              <span class="was" data-product-original-price hidden></span>
+              <span class="badge-save" data-product-discount hidden></span>
+              <span class="price-savings" data-product-savings hidden></span>
+            </div>
+            <div class="product-variants" data-product-slot="variants" hidden>
+              <span class="field-label">Variants</span>
+              <div class="variant-list" data-product-value role="group" aria-label="Available variants"></div>
+            </div>
+            <div class="product-stock-meta" data-product-slot="metrics" hidden>
+              <span class="stock-status" data-product-stock></span>
+              <span class="sold-count" data-product-sold></span>
+            </div>
+
+            <div class="qtybuy">
+              <div class="qty" aria-label="Quantity">
+                <button type="button" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" id="qtyInput" value="1" min="1" max="5" inputmode="numeric" aria-label="Quantity">
+                <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn-t btn-lg" id="addToCartButton" style="flex:1" disabled aria-disabled="true" aria-describedby="cartUnavailable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                Add to Cart
+              </button>
+              <button type="button" class="btn-t btn-ghost btn-lg" id="buyNowButton" style="flex:1" disabled aria-disabled="true" aria-describedby="cartUnavailable">
+                Buy Now
+              </button>
+            </div>
+            <span class="visually-hidden" id="cartUnavailable">Purchases are not available yet.</span>
+            <span class="visually-hidden" id="cartStatus" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame" id="heroImg" role="img" aria-label="Product image area"></div>
+          <div class="thumbs" data-empty-slots="5" role="group" aria-label="Product image views">
+            <!-- Neutral slots are replaced with one button per uploaded image when product data is supplied. -->
+            <span class="thumb thumb-placeholder" aria-hidden="true"></span>
+            <span class="thumb thumb-placeholder" aria-hidden="true"></span>
+            <span class="thumb thumb-placeholder" aria-hidden="true"></span>
+            <span class="thumb thumb-placeholder" aria-hidden="true"></span>
+            <span class="thumb thumb-placeholder" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem" id="story" aria-labelledby="story-title">
+      <div class="wrap split">
+        <div class="split-media reveal">
+          <img src="/img/MZ1967200021JRCS-media-2.webp" alt="Silver four-leaf clover necklace worn on a person" loading="lazy" />
+        </div>
+        <div class="reveal">
+          <span class="index">01</span>
+          <span class="eyebrow">Our story</span>
+          <h2 id="story-title" data-storefront-field="story_heading">Timeless elegance, simply.</h2>
+          <p data-storefront-field="story_text">At ORVYNE, we believe jewellery can be both quietly simple and enduring in style. Our point of view is guided by timeless elegance, thoughtful restraint, and an appreciation for details that speak softly. It is a way of seeing adornment as personal expression, shaped by clarity rather than excess.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stone" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="index">02</span>
+          <span class="eyebrow">The Design</span>
+          <h2 id="features-title" data-storefront-field="design_heading">Elegance in Every Detail</h2>
+        </div>
+
+        <div class="feature-row reveal">
+          <div class="feature-media">
+            <img src="/img/MZ1967200021JRCS-media-3.webp" alt="Close-up of the Silver Magnetic Heart Clover Necklace pendant with heart details" loading="lazy" />
+          </div>
+          <div class="feature-copy">
+            <h3 data-storefront-field="design_supporting_heading">A Timeless Touch</h3>
+            <p data-storefront-field="design_description">Thoughtfully presented jewellery that brings simplicity and elegance together. Discover a design that complements your personal style.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="specs" aria-labelledby="specs-title">
+      <div class="wrap wrap-narrow">
+        <div>
+          <span class="index">03</span>
+          <span class="eyebrow">Product details</span>
+          <h2 id="specs-title" style="font-size:clamp(2rem,4vw,3rem)">Specifications</h2>
+          <p data-storefront-field="specifications_intro">A four-leaf clover-inspired design with delicate heart details, available in golden and silver finishes.</p>
+          <dl class="spec-table spec-table--spaced">
+            <div class="row-s"><dt>Materials</dt><dd></dd></div>
+            <div class="row-s"><dt>Dimensions</dt><dd></dd></div>
+            <div class="row-s"><dt>Weight</dt><dd></dd></div>
+            <div class="row-s"><dt>Care</dt><dd></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <span class="index">04</span>
+          <span class="eyebrow">Questions</span>
+          <h2 id="faq-title" style="font-size:clamp(2rem,4vw,2.8rem)">FAQ</h2>
+        </div>
+        <div class="faq-list" data-storefront-faq>
+          <details class="faq">
+            <summary>Is the necklace available in silver? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Yes, the necklace is currently available in Silver.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Is this necklace suitable for everyday wear? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Its elegant and simple design can complement both everyday outfits and special occasions.</p></div>
+          </details>
+          <details class="faq">
+            <summary>How do I place an order? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Choose your preferred quantity, add the necklace to your cart and complete the checkout process with your details.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stone" id="customer-reviews" aria-labelledby="customer-reviews-title" hidden>
+      <div class="wrap">
+        <div class="rev-top">
+          <div>
+            <span class="index">05</span>
+            <span class="eyebrow">Customer feedback</span>
+            <h2 id="customer-reviews-title" style="font-size:clamp(2rem,4vw,2.8rem)">Customer Reviews</h2>
+          </div>
+        </div>
+        <div class="rev-grid" data-storefront-reviews></div>
+      </div>
+    </section>
+
+    <section class="section section--stone" id="place-order" aria-labelledby="place-order-title">
+      <div class="wrap">
+        <div class="place-order-heading">
+          <span class="index">06</span>
+          <span class="eyebrow">Checkout</span>
+          <h2 id="place-order-title">Complete Your Order</h2>
+          <p>Enter your delivery details below to place your order.</p>
+        </div>
+
+        <div class="place-order-layout">
+          <form id="placeOrderForm" class="place-order-form">
+            <div class="place-order-customer">
+              <h3>Customer Information</h3>
+              <div class="place-order-fields">
+                <label class="place-order-field">
+                  <span class="field-label">Full Name</span>
+                  <input name="customer_name" type="text" autocomplete="name" minlength="2" maxlength="180" placeholder="Enter your full name" aria-describedby="placeOrderNameError" required />
+                  <span class="place-order-error" id="placeOrderNameError" hidden></span>
+                </label>
+                <label class="place-order-field">
+                  <span class="field-label">Mobile Number</span>
+                  <input name="customer_phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+() .-]{10,20}" maxlength="20" placeholder="03XXXXXXXXX or +923XXXXXXXXX" aria-describedby="placeOrderPhoneError" required />
+                  <span class="place-order-error" id="placeOrderPhoneError" hidden></span>
+                </label>
+                <label class="place-order-field">
+                  <span class="field-label">City</span>
+                  <input name="customer_city" type="text" autocomplete="address-level2" minlength="2" maxlength="120" placeholder="Enter your city" aria-describedby="placeOrderCityError" required />
+                  <span class="place-order-error" id="placeOrderCityError" hidden></span>
+                </label>
+                <label class="place-order-field place-order-field--wide">
+                  <span class="field-label">Complete Delivery Address</span>
+                  <textarea name="delivery_address" rows="4" autocomplete="street-address" minlength="8" maxlength="1200" placeholder="House number, street, area and nearby landmark" aria-describedby="placeOrderAddressError" required></textarea>
+                  <span class="place-order-error" id="placeOrderAddressError" hidden></span>
+                </label>
+              </div>
+
+              <fieldset class="place-order-payment">
+                <legend class="field-label">Payment Method</legend>
+                <label><input type="radio" name="payment_method" value="Cash on Delivery" checked disabled /> <span>Cash on Delivery</span><span class="place-order-selected">Selected</span></label>
+              </fieldset>
+
+              <button type="submit" id="placeOrderButton" class="btn-t btn-lg btn-block" disabled>
+                <span>Confirm Order</span><span id="placeOrderButtonAmount">Amount to be confirmed</span>
+              </button>
+              <p id="placeOrderStatus" class="place-order-status" role="status" aria-live="polite" hidden></p>
+            </div>
+          </form>
+
+          <aside class="place-order-summary" aria-labelledby="placeOrderSummaryTitle">
+            <div class="place-order-summary-heading">
+              <h3 id="placeOrderSummaryTitle">Order Summary</h3>
+              <span class="place-order-free-tag" id="placeOrderDeliveryTag">FREE DELIVERY</span>
+            </div>
+            <div class="place-order-product">
+              <img id="placeOrderImage" src="/img/MZ1967200021JRCS-media-1.webp" alt="ORVYNE necklace" loading="lazy" />
+              <div class="place-order-product-copy">
+                <p id="placeOrderProductTitle">ORVYNE</p>
+                <p class="place-order-variant"><span>Variant</span><span id="placeOrderVariant">—</span></p>
+              </div>
+            </div>
+
+            <label class="place-order-quantity" for="placeOrderQuantity">
+              <span>Quantity</span>
+              <select name="quantity" id="placeOrderQuantity" form="placeOrderForm" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </label>
+
+            <dl class="place-order-totals">
+              <div><dt>Product price</dt><dd id="placeOrderUnitPrice">—</dd></div>
+              <div><dt>Subtotal</dt><dd id="placeOrderSubtotal">—</dd></div>
+                <div><dt id="placeOrderDeliveryLabel">Delivery Charges</dt><dd id="placeOrderDeliveryAmount">FREE</dd></div>
+              <div class="place-order-grand-total"><dt>Final Total</dt><dd id="placeOrderGrandTotal">—</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky product bar retained for restoration when verified product information is available.
+  <div class="buybar" id="buybar" aria-hidden="true">
+    <div class="wrap">
+      <div class="bb-prod">
+        <span class="bb-thumb" aria-hidden="true"></span>
+        <span class="bb-name">ORVYNE <span class="sub" aria-hidden="true">&nbsp;</span></span>
+      </div>
+      <a href="#buy" class="btn-t" id="bbBuy">Product details</a>
+    </div>
+  </div>
+  -->
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="ORVYNE home">
+            <img class="brand-logo" data-storefront-logo src="/img/ORVYNE%20logo.png.jpeg" alt="ORVYNE" />
+          </a>
+          <p data-storefront-field="store_description">Jewellery by ORVYNE.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#buy">Shop</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col" id="storefrontContacts" hidden>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#" data-storefront-link="contact_phone" hidden></a></li>
+            <li><a href="#" data-storefront-link="contact_email" hidden></a></li>
+            <li><a href="#" data-storefront-link="facebook_url" target="_blank" rel="noopener noreferrer" hidden>Facebook</a></li>
+            <li><a href="#" data-storefront-link="instagram_url" target="_blank" rel="noopener noreferrer" hidden>Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 <span data-storefront-field="store_name">ORVYNE</span>. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>

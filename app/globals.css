@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Tailwind is ready for future app components. The original Thread stylesheet
+   remains the source of truth for the migrated template's current appearance. */
+
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 56px;
+  max-width: none;
+  object-fit: contain;
+}
+
+.footer-brand .brand-logo {
+  height: 64px;
+}
+
+@media (max-width: 560px) {
+  .brand-logo {
+    height: 52px;
+  }
+
+  .footer-brand .brand-logo {
+    height: 58px;
+  }
+}
